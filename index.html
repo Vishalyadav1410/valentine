@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine for Aanya 💖</title>
+<style>
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(to right, #ff758c, #ff7eb3);
+        font-family: Arial, sans-serif;
+        overflow: hidden;
+    }
+
+    .card {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+        color: #ff4d6d;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        margin: 20px;
+    }
+
+    #yesBtn {
+        background-color: #ff4d6d;
+        color: white;
+    }
+
+    #noBtn {
+        background-color: #ccc;
+        position: absolute;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card" id="card">
+    <h1>Aanya 💖</h1>
+    <h2>Will you be my Valentine?</h2>
+
+    <button id="yesBtn" onclick="yesClicked()">YES 😍</button>
+    <button id="noBtn" onmouseover="moveNo()">NO 🙃</button>
+</div>
+
+<script>
+    const noBtn = document.getElementById("noBtn");
+
+    function moveNo() {
+        const x = Math.random() * (window.innerWidth - noBtn.clientWidth);
+        const y = Math.random() * (window.innerHeight - noBtn.clientHeight);
+        noBtn.style.left = `${x}px`;
+        noBtn.style.top = `${y}px`;
+    }
+
+    function yesClicked() {
+        document.body.innerHTML = `
+            <div style="
+                height:100vh;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                background:linear-gradient(to right,#ff758c,#ff7eb3);
+                font-family:Arial;
+            ">
+                <div style="
+                    background:white;
+                    padding:50px;
+                    border-radius:20px;
+                    text-align:center;
+                    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+                ">
+                    <h1 style="color:#ff4d6d;">YAYYYYY 💖</h1>
+                    <h2>Aanya, you just made me the happiest guy alive 🥰</h2>
+                    <p>I promise to annoy you, love you, and choose you every single day ❤️</p>
+                    <h3>Happy Valentine’s Day 🌹</h3>
+                </div>
+            </div>
+        `;
+    }
+</script>
+
+</body>
+</html>
